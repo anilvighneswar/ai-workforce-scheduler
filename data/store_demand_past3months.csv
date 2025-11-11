@@ -1,0 +1,98 @@
+Date,DayOfWeek,IsWeekend,Temp_Max,Precipitation,Weather_Label,Occasion,IsHoliday,Expected_Customers
+2025-08-13,Wednesday,False,,,Unknown,-,False,187
+2025-08-14,Thursday,False,,,Unknown,-,False,177
+2025-08-15,Friday,False,,,Unknown,Independence Day,True,243
+2025-08-15,Friday,False,,,Unknown,Janmashtami (Smarta),True,256
+2025-08-15,Friday,False,,,Unknown,Parsi New Year,True,230
+2025-08-16,Saturday,True,,,Unknown,Janmashtami,True,347
+2025-08-17,Sunday,True,,,Unknown,-,False,293
+2025-08-18,Monday,False,,,Unknown,-,False,191
+2025-08-19,Tuesday,False,,,Unknown,-,False,172
+2025-08-20,Wednesday,False,,,Unknown,-,False,188
+2025-08-21,Thursday,False,,,Unknown,-,False,173
+2025-08-22,Friday,False,29.0,,Light Rain,-,False,155
+2025-08-23,Saturday,True,28.7,12.2,Light Rain,-,False,246
+2025-08-24,Sunday,True,28.8,11.7,Storm,-,False,187
+2025-08-25,Monday,False,28.8,18.3,Storm,-,False,118
+2025-08-26,Tuesday,False,29.4,12.0,Storm,-,False,135
+2025-08-27,Wednesday,False,30.3,5.2,Light Rain,Ganesh Chaturthi/Vinayaka Chaturthi,True,195
+2025-08-28,Thursday,False,29.3,18.2,Storm,-,False,148
+2025-08-29,Friday,False,28.4,15.9,Storm,-,False,130
+2025-08-30,Saturday,True,28.9,11.1,Storm,-,False,194
+2025-08-31,Sunday,True,29.9,3.5,Light Rain,-,False,264
+2025-09-01,Monday,False,29.2,13.5,Light Rain,-,False,158
+2025-09-02,Tuesday,False,29.0,9.4,Storm,-,False,145
+2025-09-03,Wednesday,False,29.1,5.1,Light Rain,-,False,140
+2025-09-04,Thursday,False,27.3,14.6,Storm,-,False,135
+2025-09-05,Friday,False,27.5,16.2,Storm,Milad un-Nabi/Id-e-Milad,True,188
+2025-09-05,Friday,False,27.5,16.2,Storm,Onam,True,169
+2025-09-06,Saturday,True,27.4,21.0,Storm,-,False,221
+2025-09-07,Sunday,True,27.1,19.2,Storm,-,False,206
+2025-09-08,Monday,False,27.8,4.9,Storm,-,False,139
+2025-09-09,Tuesday,False,28.3,0.2,Partly Cloudy,-,False,170
+2025-09-10,Wednesday,False,28.3,0.1,Partly Cloudy,-,False,207
+2025-09-11,Thursday,False,28.4,0.6,Partly Cloudy,-,False,179
+2025-09-12,Friday,False,27.9,1.7,Partly Cloudy,-,False,164
+2025-09-13,Saturday,True,27.8,7.1,Storm,-,False,228
+2025-09-14,Sunday,True,28.1,61.0,Storm,-,False,197
+2025-09-15,Monday,False,27.7,57.6,Storm,-,False,147
+2025-09-16,Tuesday,False,27.5,23.6,Storm,-,False,114
+2025-09-17,Wednesday,False,27.9,18.6,Storm,-,False,124
+2025-09-18,Thursday,False,28.1,20.7,Storm,-,False,146
+2025-09-19,Friday,False,27.5,39.9,Storm,-,False,155
+2025-09-20,Saturday,True,28.0,22.4,Storm,-,False,218
+2025-09-21,Sunday,True,27.9,19.9,Storm,-,False,214
+2025-09-22,Monday,False,27.5,28.8,Storm,First Day of Sharad Navratri,True,182
+2025-09-22,Monday,False,27.5,28.8,Storm,September Equinox,True,165
+2025-09-23,Tuesday,False,27.9,7.0,Storm,-,False,133
+2025-09-24,Wednesday,False,27.7,4.3,Storm,-,False,137
+2025-09-25,Thursday,False,28.3,2.7,Storm,-,False,159
+2025-09-26,Friday,False,28.2,0.9,Partly Cloudy,-,False,185
+2025-09-27,Saturday,True,28.1,32.9,Storm,-,False,189
+2025-09-28,Sunday,True,28.0,105.0,Storm,First Day of Durga Puja Festivities,True,285
+2025-09-29,Monday,False,28.6,7.3,Storm,Maha Saptami,True,181
+2025-09-30,Tuesday,False,27.4,17.1,Storm,Maha Ashtami,True,177
+2025-10-01,Wednesday,False,27.6,15.7,Storm,Maha Navami,True,196
+2025-10-02,Thursday,False,27.5,11.5,Storm,Mahatma Gandhi Jayanti,True,202
+2025-10-02,Thursday,False,27.5,11.5,Storm,Dussehra,True,201
+2025-10-03,Friday,False,28.1,3.3,Storm,-,False,131
+2025-10-04,Saturday,True,27.6,4.9,Storm,-,False,211
+2025-10-05,Sunday,True,28.2,4.3,Storm,-,False,220
+2025-10-06,Monday,False,28.1,1.5,Storm,-,False,158
+2025-10-07,Tuesday,False,27.9,6.1,Storm,Maharishi Valmiki Jayanti,True,180
+2025-10-08,Wednesday,False,28.5,0.0,Partly Cloudy,-,False,177
+2025-10-09,Thursday,False,29.2,0.0,Partly Cloudy,-,False,163
+2025-10-10,Friday,False,29.5,0.0,Partly Cloudy,Karaka Chaturthi (Karva Chauth),True,216
+2025-10-11,Saturday,True,29.0,0.0,Partly Cloudy,-,False,282
+2025-10-12,Sunday,True,29.7,0.0,Clear,-,False,290
+2025-10-13,Monday,False,29.5,0.0,Clear,-,False,178
+2025-10-14,Tuesday,False,29.9,0.0,Clear,-,False,195
+2025-10-15,Wednesday,False,29.8,0.0,Partly Cloudy,-,False,185
+2025-10-16,Thursday,False,29.5,0.9,Storm,-,False,134
+2025-10-17,Friday,False,30.4,0.0,Partly Cloudy,-,False,185
+2025-10-18,Saturday,True,30.0,0.0,Partly Cloudy,-,False,293
+2025-10-19,Sunday,True,30.6,0.1,Partly Cloudy,-,False,269
+2025-10-20,Monday,False,31.0,0.0,Partly Cloudy,Naraka Chaturdasi,True,257
+2025-10-20,Monday,False,31.0,0.0,Partly Cloudy,Diwali/Deepavali,True,194
+2025-10-21,Tuesday,False,30.3,0.0,Partly Cloudy,-,False,192
+2025-10-22,Wednesday,False,29.6,0.0,Partly Cloudy,Govardhan Puja,True,235
+2025-10-23,Thursday,False,30.1,8.3,Storm,Bhai Duj,True,182
+2025-10-24,Friday,False,30.6,4.2,Storm,-,False,145
+2025-10-25,Saturday,True,29.7,2.9,Storm,-,False,186
+2025-10-26,Sunday,True,28.3,9.3,Storm,-,False,212
+2025-10-27,Monday,False,29.0,1.3,Storm,-,False,149
+2025-10-28,Tuesday,False,29.9,0.0,Partly Cloudy,Chhat Puja (Pratihar Sashthi/Surya Sashthi),True,256
+2025-10-29,Wednesday,False,30.1,5.8,Storm,-,False,136
+2025-10-30,Thursday,False,29.0,10.2,Storm,-,False,131
+2025-10-31,Friday,False,27.9,10.3,Storm,Halloween,True,179
+2025-11-01,Saturday,True,27.8,6.4,Storm,-,False,229
+2025-11-02,Sunday,True,27.5,8.4,Storm,-,False,220
+2025-11-03,Monday,False,27.9,7.0,Storm,-,False,136
+2025-11-04,Tuesday,False,28.3,5.1,Storm,-,False,151
+2025-11-05,Wednesday,False,27.9,1.7,Storm,Guru Nanak Jayanti,True,188
+2025-11-06,Thursday,False,28.1,0.0,Partly Cloudy,-,False,194
+2025-11-07,Friday,False,28.9,0.0,Partly Cloudy,-,False,169
+2025-11-08,Saturday,True,29.6,0.0,Clear,-,False,265
+2025-11-09,Sunday,True,28.0,0.0,Clear,-,False,264
+2025-11-10,Monday,False,28.1,0.0,Partly Cloudy,-,False,158
+2025-11-11,Tuesday,False,27.7,0.0,Partly Cloudy,-,False,184
