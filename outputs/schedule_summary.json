@@ -1,0 +1,86 @@
+{
+  "Total_Labor_Cost": 31995.0,
+  "Total_OT_Cost": 9849.0,
+  "Peak_Predicted_Day": "2025-11-16",
+  "Peak_Predicted_Customers": 279,
+  "Total_Assignments": 68,
+  "Understaffed_Count": 19,
+  "Understaffed_Details": [
+    {
+      "Date": "2025-11-15",
+      "Role": "Support"
+    },
+    {
+      "Date": "2025-11-15",
+      "Role": "Support"
+    },
+    {
+      "Date": "2025-11-15",
+      "Role": "Support"
+    },
+    {
+      "Date": "2025-11-15",
+      "Role": "Supervisor"
+    },
+    {
+      "Date": "2025-11-15",
+      "Role": "Supervisor"
+    },
+    {
+      "Date": "2025-11-15",
+      "Role": "Supervisor"
+    },
+    {
+      "Date": "2025-11-16",
+      "Role": "Stocker"
+    },
+    {
+      "Date": "2025-11-16",
+      "Role": "Support"
+    },
+    {
+      "Date": "2025-11-16",
+      "Role": "Support"
+    },
+    {
+      "Date": "2025-11-16",
+      "Role": "Support"
+    },
+    {
+      "Date": "2025-11-16",
+      "Role": "Supervisor"
+    },
+    {
+      "Date": "2025-11-16",
+      "Role": "Supervisor"
+    },
+    {
+      "Date": "2025-11-16",
+      "Role": "Supervisor"
+    },
+    {
+      "Date": "2025-11-17",
+      "Role": "Support"
+    },
+    {
+      "Date": "2025-11-17",
+      "Role": "Supervisor"
+    },
+    {
+      "Date": "2025-11-17",
+      "Role": "Supervisor"
+    },
+    {
+      "Date": "2025-11-18",
+      "Role": "Support"
+    },
+    {
+      "Date": "2025-11-18",
+      "Role": "Supervisor"
+    },
+    {
+      "Date": "2025-11-18",
+      "Role": "Supervisor"
+    }
+  ]
+}
